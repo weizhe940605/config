@@ -2,7 +2,7 @@
 
 > 订阅文件内容里的 raw 链接也已统一加 `https://gh-proxy.com/` 前缀。
 
-## 核心订阅（10）
+## 核心订阅（11）
 
 - `subscriptions/hoyi-moytv-all.json` → https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hoyi-moytv-all.json
 - `subscriptions/hudie-pure.json` → https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hudie-pure.json
@@ -15,6 +15,8 @@
 - `subscriptions/py.json` → https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/py.json
 
 - `subscriptions/hudie__Full.json` → https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hudie__Full.json
+
+- `subscriptions/webox-all.json` → https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/webox-all.json
 
 ## Zjuhe 订阅（20）
 

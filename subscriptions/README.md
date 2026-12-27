@@ -10,6 +10,7 @@
 | 魔蚁Python | 129 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/moytv.json` |
 | 蝴蝶纯净 | 194 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hudie-pure.json` |
 | 蝴蝶全量 | 157 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hudie__Full.json` |
+| WeBox 全部脚本 | 72 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/webox-all.json` |
 | 魔蚁音频 | 6 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/moytv-audio.json` |
 | 火一Python | 137 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/huoyi.json` |
 | 火一音频 | 11 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/huoyi-audio.json` |
