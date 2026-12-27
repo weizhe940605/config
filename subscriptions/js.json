@@ -4,7 +4,7 @@
       "key": "js_dongli1",
       "name": "东梨短剧",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/dongli(1).js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/dongli(1).js",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 0
@@ -13,7 +13,7 @@
       "key": "js_hongguo",
       "name": "官方免费短剧",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/hongguo.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/hongguo.js",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 0
@@ -22,7 +22,7 @@
       "key": "js_j4jdy32t-app",
       "name": "蜘蛛直播",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/j4jdy32t-app.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/j4jdy32t-app.js",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 0
@@ -31,7 +31,7 @@
       "key": "js_redguoxianji",
       "name": "红果显季",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/redguoxianji.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/redguoxianji.js",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 0
@@ -40,7 +40,7 @@
       "key": "js_volcanoexpo-com",
       "name": "国产剧网",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/volcanoexpo-com.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/volcanoexpo-com.js",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 0
@@ -49,7 +49,7 @@
       "key": "js_xpg1",
       "name": "小苹果影视",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/xpg1.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguojs/xpg1.js",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 0

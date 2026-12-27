@@ -67,7 +67,7 @@ App 会读取配置所在目录（`configPath` 的父目录），按相对地址
 订阅地址是：
 
 ```text
-https://raw.githubusercontent.com/wokaotianshi123/config/refs/heads/main/xiaoguojs/xiaoguojs.json
+https://gh-proxy.com/https://raw.githubusercontent.com/wokaotianshi123/config/refs/heads/main/xiaoguojs/xiaoguojs.json
 ```
 
 按订阅自身目录（`.../main/xiaoguojs/`）解析：

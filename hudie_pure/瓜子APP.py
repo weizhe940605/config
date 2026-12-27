@@ -247,7 +247,7 @@ class Spider(BaseSpider):
     ]
     APP_VERSION = "2610029"
     APP_PACKAGE = "com.k3167e0237.v4fabfaac9.r78b58fb0620261207"
-    CONFIG_URL = "https://raw.githubusercontent.com/tdopops/jiafeimao/main/0103/jfm-android-prod.json"
+    CONFIG_URL = "https://gh-proxy.com/https://raw.githubusercontent.com/tdopops/jiafeimao/main/0103/jfm-android-prod.json"
     CONFIG_AES_KEY = "8jhM5h6dezq4QifP"
     CONFIG_AES_IV = "tho3aAHJyZCWAfTG"
     PLAY_REF_FALLBACK = "http://WJiZxLXA2.com/"

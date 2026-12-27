@@ -5,7 +5,7 @@ import urllib.parse
 
 TIMEOUT_MS = 8000
 PAGE_SIZE = 20
-PLACEHOLDER_PIC = "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/main/icons/douban_placeholder.png"
+PLACEHOLDER_PIC = "https://gh-proxy.com/https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/main/icons/douban_placeholder.png"
 
 try:
     from base.spider import Spider as BaseSpider
