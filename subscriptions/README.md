@@ -8,6 +8,7 @@
 |---|---|---|
 | 全部合并 | 283 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hoyi-moytv-all.json` |
 | 魔蚁Python | 129 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/moytv.json` |
+| 蝴蝶纯净 | 194 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/hudie-pure.json` |
 | 魔蚁音频 | 6 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/moytv-audio.json` |
 | 火一Python | 137 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/huoyi.json` |
 | 火一音频 | 11 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/huoyi-audio.json` |
