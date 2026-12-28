@@ -334,6 +334,15 @@
       "quickSearch": 0
     },
     {
+      "key": "py_chengzi",
+      "name": "排序",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/xiaoguopy/chengzi.py",
+      "searchable": 1,
+      "filterable": 1,
+      "quickSearch": 0
+    },
+    {
       "key": "py_chinax",
       "name": "🔞中国X站",
       "type": 3,
