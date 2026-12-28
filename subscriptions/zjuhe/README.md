@@ -7,11 +7,11 @@
 
 | 索引 | 插件数 | 订阅地址 |
 |---|---|---|
-| sub_all.json | 294 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_all.json` |
-| sub_zjuhe_v4.json | 333 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_zjuhe_v4.json` |
-| sub_zjuhe_v3.json | 333 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_zjuhe_v3.json` |
-| sub_zjuhe_v2.json | 333 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_zjuhe_v2.json` |
-| sub_moyi_full.json | 294 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_moyi_full.json` |
-| subscription.json | 246 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_subscription.json` |
-| subscription_latest.json | 129 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_subscription_latest.json` |
-| sub129_v2.json | 129 | `https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub129_v2.json` |
+| sub_all.json | 294 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_all.json` |
+| sub_zjuhe_v4.json | 333 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_zjuhe_v4.json` |
+| sub_zjuhe_v3.json | 333 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_zjuhe_v3.json` |
+| sub_zjuhe_v2.json | 333 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_zjuhe_v2.json` |
+| sub_moyi_full.json | 294 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub_moyi_full.json` |
+| subscription.json | 246 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_subscription.json` |
+| subscription_latest.json | 129 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_subscription_latest.json` |
+| sub129_v2.json | 129 | `https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/subscriptions/zjuhe/abs_sub129_v2.json` |

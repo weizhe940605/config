@@ -22,7 +22,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_BASE = "https://raw.githubusercontent.com/CxiaoyuN/config/main/"
+RAW_BASE = "https://gh-proxy.com/https://raw.githubusercontent.com/CxiaoyuN/config/main/"
 
 
 def _key(file_name: str, prefix: str) -> str:
